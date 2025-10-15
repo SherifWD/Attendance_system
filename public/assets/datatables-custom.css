@@ -1,0 +1,6 @@
+.table-striped tbody tr.active:nth-child(odd) td.sorting_1, .table-striped tbody tr.active:nth-child(odd) th.sorting_1{
+    background-color: #017ebc !important;
+}
+.table-striped tbody tr.active:nth-child(even) td.sorting_1, .table-striped tbody tr.active:nth-child(odd) th.sorting_1{
+    background-color: #08C !important;
+}

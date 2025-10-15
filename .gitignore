@@ -1,0 +1,17 @@
+/vendor
+/node_modules
+/public/storage
+/public/uploads
+Homestead.yaml
+error_log
+public/error_log
+Homestead.json
+supervisor_attendance.conf
+.env
+composer.phar
+/public/.well-known/
+/storage/oauth-private.key
+/storage/oauth-public.key
+/public/.htaccess
+composer.lock
+checkout-all-branches.sh
